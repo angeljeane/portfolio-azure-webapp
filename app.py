@@ -6,13 +6,13 @@ app = Flask(__name__)
 @app.get("/")
 def home():
     profile = {
-        "name": "Yuki Minami",
+        "name": "Angelica Jean Evangelista",
         "title": "Aspiring Cloud Developer",
         "bio": "I build simple, useful web experiences and enjoy learning modern cloud tools.",
-        "location": "City, Country",
-        "email": "you@example.com",
-        "github": "https://github.com/yourusername",
-        "linkedin": "https://www.linkedin.com/in/yourusername",
+        "location": "Manila, Philippines",
+        "email": "angelicajeanevangelist@gmail.com",
+        "github": "https://github.com/angelicajeane",
+        "linkedin": "https://www.linkedin.com/in/angelica-jean-evangelista",
     }
     projects = [
         {
